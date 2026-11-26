@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кафедра Н2 — Контакты</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.svg" alt="Кафедра Н2" class="brand-logo" width="280" height="44">
+      </a>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="teachers.html" class="nav-link">Преподаватели</a></li>
+          <li><a href="applications.html" class="nav-link">Заявки абитуриентов</a></li>
+          <li><a href="schedule.html" class="nav-link">Расписание</a></li>
+          <li><a href="contacts.html" class="nav-link active">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Контакты -->
+  <main class="main-content">
+    
+    <header class="page-intro">
+      <h1 class="page-title">Контакты</h1>
+      <p class="page-subtitle">Информация для связи с кафедрой Н2</p>
+    </header>
+
+    <div class="contacts-grid">
+
+      <!-- Блок информации -->
+      <section class="box">
+        <h2>Контакты кафедры</h2>
+        <ul class="simple-list" style="padding-left: 0; list-style: none;">
+          <li style="margin-bottom: 10px;"><strong>Адрес:</strong> г. Москва, ул. Студенческая, д. 42, Учебный корпус № 2, этаж 4, ауд. 405</li>
+          <li style="margin-bottom: 10px;"><strong>Телефон:</strong> <a href="tel:+74957890123">+7 (495) 789-01-23</a></li>
+          <li style="margin-bottom: 10px;"><strong>Электронная почта:</strong> <a href="mailto:n2-dept@univ.edu">n2-dept@univ.edu</a></li>
+          <li style="margin-bottom: 10px;"><strong>Часы работы:</strong> Пн – Пт: 09:00 – 17:30</li>
+        </ul>
+
+        <div style="background-color: #f1f5f9; border: 1px dashed #94a3b8; padding: 15px; text-align: center; margin-top: 15px; border-radius: 4px;">
+          Карта расположения корпуса (заглушка под карту для ПР 2)
+        </div>
+      </section>
+
+      <!-- Форма обратной связи -->
+      <section class="box">
+        <h2>Задать вопрос</h2>
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="c-name">Ваше имя:</label>
+            <input type="text" id="c-name" name="name" class="form-control" placeholder="Иван" required>
+          </div>
+
+          <div class="form-group">
+            <label for="c-email">Ваш Email:</label>
+            <input type="email" id="c-email" name="email" class="form-control" placeholder="ivan@mail.ru" required>
+          </div>
+
+          <div class="form-group">
+            <label for="c-msg">Сообщение:</label>
+            <textarea id="c-msg" name="message" class="form-control" rows="4" placeholder="Ваш вопрос..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Отправить</button>
+        </form>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <p><strong>Кафедра Н2</strong> «Инновационная инженерия и интеллектуальные системы»</p>
+        <p>Учебный корпус № 2, ауд. 405. Тел.: (495) 789-01-23</p>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="teachers.html">Преподаватели</a></li>
+        <li><a href="applications.html">Заявки</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
