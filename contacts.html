@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Кафедра Н2 — Контакты</title>
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="assets/main.js" defer></script>
 </head>
 <body>
 
@@ -40,34 +43,39 @@
       <section class="box">
         <h2>Контакты кафедры</h2>
         <ul class="simple-list" style="padding-left: 0; list-style: none;">
-          <li style="margin-bottom: 10px;"><strong>Адрес:</strong> г. Москва, ул. Студенческая, д. 42, Учебный корпус № 2, этаж 4, ауд. 405</li>
-          <li style="margin-bottom: 10px;"><strong>Телефон:</strong> <a href="tel:+74957890123">+7 (495) 789-01-23</a></li>
+          <li style="margin-bottom: 10px;"><strong>Адрес:</strong> 190005, г. Санкт-Петербург, ул. 1-я Красноармейская, д. 1/21, БГТУ «ВОЕНМЕХ» им. Д.Ф. Устинова, Главный корпус, ауд. 255</li>
+          <li style="margin-bottom: 10px;"><strong>Телефон:</strong> <a href="tel:+78124957777">+7 (812) 495-77-77</a></li>
           <li style="margin-bottom: 10px;"><strong>Электронная почта:</strong> <a href="mailto:n2-dept@univ.edu">n2-dept@univ.edu</a></li>
           <li style="margin-bottom: 10px;"><strong>Часы работы:</strong> Пн – Пт: 09:00 – 17:30</li>
         </ul>
 
-        <div style="background-color: #f1f5f9; border: 1px dashed #94a3b8; padding: 15px; text-align: center; margin-top: 15px; border-radius: 4px;">
-          Карта расположения корпуса (заглушка под карту для ПР 2)
+        <div class="map-container">
+          <div id="map-status" class="map-status">Загрузка координат корпуса через Nominatim OpenStreetMap API...</div>
+          <div id="campus-map" aria-label="Интерактивная карта расположения кафедры Н2"></div>
         </div>
       </section>
 
       <!-- Форма обратной связи -->
       <section class="box">
         <h2>Задать вопрос</h2>
-        <form action="#" method="post">
+        <div id="contact-alert" style="display: none;"></div>
+        <form id="contact-form" action="#" method="post" novalidate>
           <div class="form-group">
             <label for="c-name">Ваше имя:</label>
-            <input type="text" id="c-name" name="name" class="form-control" placeholder="Иван" required>
+            <input type="text" id="c-name" name="name" class="form-control" placeholder="Иван">
+            <span id="c-name-error" class="field-error"></span>
           </div>
 
           <div class="form-group">
             <label for="c-email">Ваш Email:</label>
-            <input type="email" id="c-email" name="email" class="form-control" placeholder="ivan@mail.ru" required>
+            <input type="email" id="c-email" name="email" class="form-control" placeholder="ivan@mail.ru">
+            <span id="c-email-error" class="field-error"></span>
           </div>
 
           <div class="form-group">
             <label for="c-msg">Сообщение:</label>
-            <textarea id="c-msg" name="message" class="form-control" rows="4" placeholder="Ваш вопрос..." required></textarea>
+            <textarea id="c-msg" name="message" class="form-control" rows="4" placeholder="Ваш вопрос..."></textarea>
+            <span id="c-msg-error" class="field-error"></span>
           </div>
 
           <button type="submit" class="btn btn-primary">Отправить</button>
@@ -83,7 +91,7 @@
     <div class="footer-container">
       <div>
         <p><strong>Кафедра Н2</strong> «Инновационная инженерия и интеллектуальные системы»</p>
-        <p>Учебный корпус № 2, ауд. 405. Тел.: (495) 789-01-23</p>
+        <p>Санкт-Петербург, ул. 1-я Красноармейская, д. 1/21, ауд. 255. Тел.: (812) 495-77-77</p>
       </div>
       <ul class="footer-nav">
         <li><a href="index.html">Главная</a></li>

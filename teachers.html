@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Кафедра Н2 — Преподаватели</title>
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/main.js" defer></script>
 </head>
 <body>
 
@@ -36,14 +37,14 @@
 
     <!-- Разметка фильтрации и сортировки (под ПР 2) -->
     <section class="filter-panel">
-      <form class="filter-form" action="#" method="get">
+      <form id="teacher-filter-form" class="filter-form" action="#" method="get" onsubmit="return false;">
         <div class="form-group">
           <label for="degree-select">Должность / степень:</label>
           <select id="degree-select" name="degree" class="form-control">
             <option value="all">Все должности</option>
             <option value="prof">Профессора</option>
             <option value="doc">Доценты</option>
-            <option value="teach">Преподаватели</option>
+            <option value="teach">Преподаватели и ассистенты</option>
           </select>
         </div>
 
@@ -52,20 +53,20 @@
           <select id="sort-select" name="sort" class="form-control">
             <option value="name-asc">По алфавиту (А-Я)</option>
             <option value="name-desc">По алфавиту (Я-А)</option>
-            <option value="exp">По стажу</option>
+            <option value="exp">По стажу (от большего)</option>
           </select>
         </div>
 
         <div class="form-group">
-          <button type="button" class="btn btn-outline">Найти</button>
+          <button id="reset-filter-btn" type="button" class="btn btn-outline">Сбросить</button>
         </div>
       </form>
     </section>
 
     <!-- Список 12 преподавателей -->
-    <section class="teachers-grid">
+    <section id="teachers-container" class="teachers-grid">
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="prof" data-name="Иванов А. С." data-exp="24">
         <img src="assets/images/teacher-1.svg" alt="Иванов Александр Сергеевич" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Иванов А. С.</h2>
@@ -78,7 +79,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="doc" data-name="Смирнова Е. В." data-exp="16">
         <img src="assets/images/teacher-2.svg" alt="Смирнова Елена Васильевна" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Смирнова Е. В.</h2>
@@ -91,7 +92,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="doc" data-name="Кузнецов Д. М." data-exp="12">
         <img src="assets/images/teacher-3.svg" alt="Кузнецов Дмитрий Михайлович" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Кузнецов Д. М.</h2>
@@ -104,7 +105,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="teach" data-name="Васильева О. Н." data-exp="9">
         <img src="assets/images/teacher-4.svg" alt="Васильева Ольга Николаевна" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Васильева О. Н.</h2>
@@ -117,7 +118,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="doc" data-name="Петров И. В." data-exp="14">
         <img src="assets/images/teacher-5.svg" alt="Петров Игорь Владимирович" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Петров И. В.</h2>
@@ -130,7 +131,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="teach" data-name="Соколова М. А." data-exp="7">
         <img src="assets/images/teacher-6.svg" alt="Соколова Марина Алексеевна" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Соколова М. А.</h2>
@@ -143,7 +144,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="doc" data-name="Михайлов С. П." data-exp="15">
         <img src="assets/images/teacher-7.svg" alt="Михайлов Сергей Павлович" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Михайлов С. П.</h2>
@@ -156,7 +157,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="teach" data-name="Федорова А. К." data-exp="4">
         <img src="assets/images/teacher-8.svg" alt="Федорова Анна Константиновна" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Федорова А. К.</h2>
@@ -169,7 +170,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="doc" data-name="Морозов Н. В." data-exp="11">
         <img src="assets/images/teacher-9.svg" alt="Морозов Николай Викторович" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Морозов Н. В.</h2>
@@ -182,7 +183,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="teach" data-name="Волкова Т. Б." data-exp="8">
         <img src="assets/images/teacher-10.svg" alt="Волкова Татьяна Борисовна" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Волкова Т. Б.</h2>
@@ -195,7 +196,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="prof" data-name="Алексеев П. Г." data-exp="28">
         <img src="assets/images/teacher-11.svg" alt="Алексеев Павел Григорьевич" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Алексеев П. Г.</h2>
@@ -208,7 +209,7 @@
         </div>
       </article>
 
-      <article class="teacher-card">
+      <article class="teacher-card" data-role="teach" data-name="Лебедева Н. С." data-exp="5">
         <img src="assets/images/teacher-12.svg" alt="Лебедева Наталья Сергеевна" class="teacher-photo" width="300" height="300">
         <div class="teacher-body">
           <h2 class="teacher-name">Лебедева Н. С.</h2>
@@ -229,7 +230,7 @@
     <div class="footer-container">
       <div>
         <p><strong>Кафедра Н2</strong> «Инновационная инженерия и интеллектуальные системы»</p>
-        <p>Учебный корпус № 2, ауд. 405. Тел.: (495) 789-01-23</p>
+        <p>Санкт-Петербург, ул. 1-я Красноармейская, д. 1/21, ауд. 255. Тел.: (812) 495-77-77</p>
       </div>
       <ul class="footer-nav">
         <li><a href="index.html">Главная</a></li>

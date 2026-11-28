@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Кафедра Н2 — Заявки абитуриентов</title>
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/main.js" defer></script>
 </head>
 <body>
 
@@ -39,36 +40,43 @@
       <!-- Форма новой записи -->
       <section class="box">
         <h2>Подать заявление</h2>
-        <form action="#" method="post">
+        <div id="application-alert" style="display: none;"></div>
+        <form id="application-form" action="#" method="post" novalidate>
           
           <div class="form-group">
             <label for="fio">ФИО абитуриента:</label>
-            <input type="text" id="fio" name="fio" class="form-control" placeholder="Иванов Иван Иванович" required>
+            <input type="text" id="fio" name="fio" class="form-control" placeholder="Иванов Иван Иванович">
+            <span id="fio-error" class="field-error"></span>
           </div>
 
           <div class="form-group">
             <label for="email">Электронная почта:</label>
-            <input type="email" id="email" name="email" class="form-control" placeholder="ivanov@mail.ru" required>
+            <input type="email" id="email" name="email" class="form-control" placeholder="ivanov@mail.ru">
+            <span id="email-error" class="field-error"></span>
           </div>
 
           <div class="form-group">
             <label for="phone">Номер телефона:</label>
-            <input type="tel" id="phone" name="phone" class="form-control" placeholder="+7 (999) 123-45-67" required>
+            <input type="tel" id="phone" name="phone" class="form-control" placeholder="+7 (999) 123-45-67">
+            <span id="phone-error" class="field-error"></span>
           </div>
 
           <div class="form-group">
             <label for="prog">Направление:</label>
-            <select id="prog" name="prog" class="form-control" required>
+            <select id="prog" name="prog" class="form-control">
               <option value="" disabled selected>Выберите направление</option>
               <option value="09.03.01">09.03.01 Информатика и ВТ</option>
               <option value="09.03.02">09.03.02 Информационные системы</option>
+              <option value="09.03.02">09.03.04 Программная инженерия</option>
               <option value="09.04.02">09.04.02 Интеллектуальные ИС (магистратура)</option>
             </select>
+            <span id="prog-error" class="field-error"></span>
           </div>
 
           <div class="form-group">
             <label for="points">Сумма баллов ЕГЭ:</label>
-            <input type="number" id="points" name="points" class="form-control" min="100" max="310" placeholder="250" required>
+            <input type="number" id="points" name="points" class="form-control" min="100" max="310" placeholder="250">
+            <span id="points-error" class="field-error"></span>
           </div>
 
           <div class="form-group">
@@ -86,11 +94,11 @@
         
         <div class="stats-row">
           <div class="stat-item">
-            <div class="stat-num">48</div>
+            <div id="stat-total" class="stat-num">48</div>
             <div class="stat-text">Всего заявок</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num">246</div>
+            <div id="stat-avg" class="stat-num">246</div>
             <div class="stat-text">Средний балл</div>
           </div>
           <div class="stat-item">
@@ -111,7 +119,7 @@
                 <th>Статус</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody id="applications-table-body">
               <tr>
                 <td>#48</td>
                 <td>Миронов А. В.</td>
@@ -162,7 +170,7 @@
     <div class="footer-container">
       <div>
         <p><strong>Кафедра Н2</strong> «Инновационная инженерия и интеллектуальные системы»</p>
-        <p>Учебный корпус № 2, ауд. 405. Тел.: (495) 789-01-23</p>
+        <p>Санкт-Петербург, ул. 1-я Красноармейская, д. 1/21, ауд. 255. Тел.: (812) 495-77-77</p>
       </div>
       <ul class="footer-nav">
         <li><a href="index.html">Главная</a></li>

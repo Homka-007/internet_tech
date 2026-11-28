@@ -440,6 +440,84 @@ th {
   text-decoration: underline;
 }
 
+/* ==========================================================================
+   Стили для интерактивности (Практическая работа № 2)
+   ========================================================================== */
+
+/* Валидация форм: ошибки и подсветка */
+.field-error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 3px;
+  display: block;
+}
+
+.input-invalid {
+  border-color: #dc2626 !important;
+  background-color: #fef2f2;
+}
+
+/* Сообщения об успешной отправке */
+.alert-box {
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.alert-success {
+  background-color: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+}
+
+.alert-warning {
+  background-color: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+}
+
+/* Интерактивная карта корпуса (Leaflet + Nominatim) */
+.map-container {
+  margin-top: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: #f8fafc;
+}
+
+#campus-map {
+  width: 100%;
+  height: 260px;
+  background-color: #e2e8f0;
+}
+
+.map-status {
+  padding: 8px 12px;
+  font-size: 12px;
+  border-bottom: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #475569;
+}
+
+/* Строка с подсказкой при пустом фильтре */
+.empty-filter-msg {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+  font-size: 14px;
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 4px;
+}
+
+/* Подсветка добавленной заявки */
+.row-new {
+  background-color: #ecfdf5 !important;
+  transition: background-color 1s ease;
+}
+
 /* Мобильная адаптация */
 @media (max-width: 768px) {
   .header-container {
