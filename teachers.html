@@ -9,7 +9,6 @@
 </head>
 <body>
 
-  <!-- Шапка сайта -->
   <header class="site-header">
     <div class="header-container">
       <a href="index.html" class="brand-link">
@@ -22,12 +21,12 @@
           <li><a href="applications.html" class="nav-link">Заявки абитуриентов</a></li>
           <li><a href="schedule.html" class="nav-link">Расписание</a></li>
           <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+          <li id="auth-nav-item"><a href="auth.html" class="nav-link">Вход</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- Основная часть -->
   <main class="main-content">
     
     <header class="page-intro">
@@ -35,7 +34,6 @@
       <p class="page-subtitle">Штатный состав кафедры инновационной инженерии и интеллектуальных систем</p>
     </header>
 
-    <!-- Разметка фильтрации и сортировки (под ПР 2) -->
     <section class="filter-panel">
       <form id="teacher-filter-form" class="filter-form" action="#" method="get" onsubmit="return false;">
         <div class="form-group">
@@ -63,169 +61,13 @@
       </form>
     </section>
 
-    <!-- Список 12 преподавателей -->
+    <!-- Список 15 преподавателей -->
     <section id="teachers-container" class="teachers-grid">
-
-      <article class="teacher-card" data-role="prof" data-name="Иванов А. С." data-exp="24">
-        <img src="assets/images/teacher-1.svg" alt="Иванов Александр Сергеевич" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Иванов А. С.</h2>
-          <p class="teacher-title">Заведующий кафедрой, д.т.н., профессор</p>
-          <p class="teacher-desc">Архитектура распределенных систем, проектирование сложных комплексов.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 24 года</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="doc" data-name="Смирнова Е. В." data-exp="16">
-        <img src="assets/images/teacher-2.svg" alt="Смирнова Елена Васильевна" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Смирнова Е. В.</h2>
-          <p class="teacher-title">Доцент, к.т.н.</p>
-          <p class="teacher-desc">Объектно-ориентированное программирование, структуры данных.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 16 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="doc" data-name="Кузнецов Д. М." data-exp="12">
-        <img src="assets/images/teacher-3.svg" alt="Кузнецов Дмитрий Михайлович" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Кузнецов Д. М.</h2>
-          <p class="teacher-title">Доцент, к.т.н.</p>
-          <p class="teacher-desc">Интернет-технологии, клиент-серверные приложения, веб-разработка.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 12 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="teach" data-name="Васильева О. Н." data-exp="9">
-        <img src="assets/images/teacher-4.svg" alt="Васильева Ольга Николаевна" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Васильева О. Н.</h2>
-          <p class="teacher-title">Старший преподаватель</p>
-          <p class="teacher-desc">Базы данных, язык SQL, проектирование реляционных схем.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 9 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="doc" data-name="Петров И. В." data-exp="14">
-        <img src="assets/images/teacher-5.svg" alt="Петров Игорь Владимирович" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Петров И. В.</h2>
-          <p class="teacher-title">Доцент, к.ф.-м.н.</p>
-          <p class="teacher-desc">Методы оптимизации, прикладной анализ данных, алгоритмы ИИ.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 14 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="teach" data-name="Соколова М. А." data-exp="7">
-        <img src="assets/images/teacher-6.svg" alt="Соколова Марина Алексеевна" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Соколова М. А.</h2>
-          <p class="teacher-title">Преподаватель</p>
-          <p class="teacher-desc">Микроконтроллеры, аппаратное обеспечение интеллектуальных систем.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 7 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="doc" data-name="Михайлов С. П." data-exp="15">
-        <img src="assets/images/teacher-7.svg" alt="Михайлов Сергей Павлович" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Михайлов С. П.</h2>
-          <p class="teacher-title">Доцент, к.т.н.</p>
-          <p class="teacher-desc">Информационная безопасность, защита сетевых протоколов.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 15 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="teach" data-name="Федорова А. К." data-exp="4">
-        <img src="assets/images/teacher-8.svg" alt="Федорова Анна Константиновна" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Федорова А. К.</h2>
-          <p class="teacher-title">Ассистент</p>
-          <p class="teacher-desc">Основы интерфейсов, верстка веб-страниц, практикумы.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 4 года</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="doc" data-name="Морозов Н. В." data-exp="11">
-        <img src="assets/images/teacher-9.svg" alt="Морозов Николай Викторович" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Морозов Н. В.</h2>
-          <p class="teacher-title">Доцент, к.т.н.</p>
-          <p class="teacher-desc">Операционные системы, системное администрирование.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 11 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="teach" data-name="Волкова Т. Б." data-exp="8">
-        <img src="assets/images/teacher-10.svg" alt="Волкова Татьяна Борисовна" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Волкова Т. Б.</h2>
-          <p class="teacher-title">Старший преподаватель</p>
-          <p class="teacher-desc">Тестирование программного обеспечения, верификация систем.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 8 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="prof" data-name="Алексеев П. Г." data-exp="28">
-        <img src="assets/images/teacher-11.svg" alt="Алексеев Павел Григорьевич" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Алексеев П. Г.</h2>
-          <p class="teacher-title">Профессор, д.т.н.</p>
-          <p class="teacher-desc">Теория систем, системный анализ и принятие решений.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 28 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="teacher-card" data-role="teach" data-name="Лебедева Н. С." data-exp="5">
-        <img src="assets/images/teacher-12.svg" alt="Лебедева Наталья Сергеевна" class="teacher-photo" width="300" height="300">
-        <div class="teacher-body">
-          <h2 class="teacher-name">Лебедева Н. С.</h2>
-          <p class="teacher-title">Преподаватель</p>
-          <p class="teacher-desc">Прикладное программирование, мобильные приложения.</p>
-          <div class="teacher-footer">
-            <span>Стаж: 5 лет</span>
-            <a href="teacher-detail.html">Профиль</a>
-          </div>
-        </div>
-      </article>
-
+      <p style="grid-column: 1 / -1; color: #64748b;">Загрузка списка преподавателей с сервера...</p>
     </section>
+
   </main>
 
-  <!-- Подвал сайта -->
   <footer class="site-footer">
     <div class="footer-container">
       <div>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-label="Преподаватель Ковалев В. И.">
+  <rect width="300" height="300" fill="#e2e8f0" />
+  <circle cx="150" cy="110" r="50" fill="#94a3b8" />
+  <path d="M60 250 C60 180, 240 180, 240 250 Z" fill="#94a3b8" />
+  <rect x="0" y="240" width="300" height="60" fill="#cbd5e1" />
+  <text x="150" y="265" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e293b" text-anchor="middle">Ковалев В. И.</text>
+  <text x="150" y="285" font-family="Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Доцент, к.т.н.</text>
+</svg>

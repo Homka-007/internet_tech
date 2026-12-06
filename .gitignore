@@ -1,0 +1,15 @@
+# База данных SQLite (не добавлять в Git)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python окружение и кэш
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OpenCode & IDE
+.idea/
+.vscode/

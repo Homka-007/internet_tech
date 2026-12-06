@@ -440,10 +440,6 @@ th {
   text-decoration: underline;
 }
 
-/* ==========================================================================
-   Стили для интерактивности (Практическая работа № 2)
-   ========================================================================== */
-
 /* Валидация форм: ошибки и подсветка */
 .field-error {
   color: #dc2626;
@@ -457,7 +453,7 @@ th {
   background-color: #fef2f2;
 }
 
-/* Сообщения об успешной отправке */
+/* Сообщения формы */
 .alert-box {
   padding: 10px 14px;
   border-radius: 4px;
@@ -477,7 +473,7 @@ th {
   color: #92400e;
 }
 
-/* Интерактивная карта корпуса (Leaflet + Nominatim) */
+/* Интерактивная карта корпуса */
 .map-container {
   margin-top: 15px;
   border: 1px solid #cbd5e1;
@@ -500,7 +496,7 @@ th {
   color: #475569;
 }
 
-/* Строка с подсказкой при пустом фильтре */
+/* Подсказка при пустом результате фильтрации */
 .empty-filter-msg {
   grid-column: 1 / -1;
   text-align: center;
@@ -510,12 +506,6 @@ th {
   background: #ffffff;
   border: 1px dashed #cbd5e1;
   border-radius: 4px;
-}
-
-/* Подсветка добавленной заявки */
-.row-new {
-  background-color: #ecfdf5 !important;
-  transition: background-color 1s ease;
 }
 
 /* Мобильная адаптация */

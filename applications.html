@@ -9,7 +9,6 @@
 </head>
 <body>
 
-  <!-- Шапка сайта -->
   <header class="site-header">
     <div class="header-container">
       <a href="index.html" class="brand-link">
@@ -22,12 +21,12 @@
           <li><a href="applications.html" class="nav-link active">Заявки абитуриентов</a></li>
           <li><a href="schedule.html" class="nav-link">Расписание</a></li>
           <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+          <li id="auth-nav-item"><a href="auth.html" class="nav-link">Вход</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- Основная часть: Страница действия пользователя (Группа Г: Учет и статистика) -->
   <main class="main-content">
     
     <header class="page-intro">
@@ -40,6 +39,9 @@
       <!-- Форма новой записи -->
       <section class="box">
         <h2>Подать заявление</h2>
+        <div id="application-auth-banner" class="alert-box alert-warning" style="display: none; margin-bottom: 12px;">
+          Подача заявлений доступна только зарегистрированным абитуриентам. Пожалуйста, <a href="auth.html">войдите или зарегистрируйтесь</a>.
+        </div>
         <div id="application-alert" style="display: none;"></div>
         <form id="application-form" action="#" method="post" novalidate>
           
@@ -67,7 +69,7 @@
               <option value="" disabled selected>Выберите направление</option>
               <option value="09.03.01">09.03.01 Информатика и ВТ</option>
               <option value="09.03.02">09.03.02 Информационные системы</option>
-              <option value="09.03.02">09.03.04 Программная инженерия</option>
+              <option value="09.03.04">09.03.04 Программная инженерия</option>
               <option value="09.04.02">09.04.02 Интеллектуальные ИС (магистратура)</option>
             </select>
             <span id="prog-error" class="field-error"></span>
@@ -84,7 +86,7 @@
             <textarea id="note" name="note" class="form-control" rows="2" placeholder="Наличие аттестата с отличием или ГТО"></textarea>
           </div>
 
-          <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить заявку</button>
+          <button id="application-submit-btn" type="submit" class="btn btn-primary" style="width: 100%;">Отправить заявку</button>
         </form>
       </section>
 
@@ -94,11 +96,11 @@
         
         <div class="stats-row">
           <div class="stat-item">
-            <div id="stat-total" class="stat-num">48</div>
+            <div id="stat-total" class="stat-num">—</div>
             <div class="stat-text">Всего заявок</div>
           </div>
           <div class="stat-item">
-            <div id="stat-avg" class="stat-num">246</div>
+            <div id="stat-avg" class="stat-num">—</div>
             <div class="stat-text">Средний балл</div>
           </div>
           <div class="stat-item">
@@ -107,7 +109,11 @@
           </div>
         </div>
 
-        <h3 style="font-size: 15px; margin-bottom: 6px;">Последние поданные заявления</h3>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+          <h3 id="table-heading" style="font-size: 15px; margin-bottom: 0;">Последние поданные заявления</h3>
+          <span id="my-apps-badge" style="display: none; font-size: 12px; background: #e0f2fe; color: #0369a1; padding: 2px 8px; border-radius: 4px;">Ваши личные заявления</span>
+        </div>
+
         <div class="table-wrap">
           <table>
             <thead>
@@ -121,39 +127,7 @@
             </thead>
             <tbody id="applications-table-body">
               <tr>
-                <td>#48</td>
-                <td>Миронов А. В.</td>
-                <td>09.03.02</td>
-                <td>264</td>
-                <td>Принято</td>
-              </tr>
-              <tr>
-                <td>#47</td>
-                <td>Калинина Д. С.</td>
-                <td>09.04.02</td>
-                <td>92</td>
-                <td>Рассмотрение</td>
-              </tr>
-              <tr>
-                <td>#46</td>
-                <td>Тимофеев К. Р.</td>
-                <td>09.03.01</td>
-                <td>248</td>
-                <td>Принято</td>
-              </tr>
-              <tr>
-                <td>#45</td>
-                <td>Зайцева П. М.</td>
-                <td>09.03.02</td>
-                <td>255</td>
-                <td>Рассмотрение</td>
-              </tr>
-              <tr>
-                <td>#44</td>
-                <td>Горбунов С. И.</td>
-                <td>09.03.02</td>
-                <td>231</td>
-                <td>Принято</td>
+                <td colspan="5" style="text-align: center; color: #64748b;">Загрузка данных...</td>
               </tr>
             </tbody>
           </table>
@@ -165,7 +139,6 @@
 
   </main>
 
-  <!-- Подвал сайта -->
   <footer class="site-footer">
     <div class="footer-container">
       <div>

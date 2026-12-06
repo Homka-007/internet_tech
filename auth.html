@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кафедра Н2 — Вход и Регистрация</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.svg" alt="Кафедра Н2" class="brand-logo" width="280" height="44">
+      </a>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="teachers.html" class="nav-link">Преподаватели</a></li>
+          <li><a href="applications.html" class="nav-link">Заявки абитуриентов</a></li>
+          <li><a href="schedule.html" class="nav-link">Расписание</a></li>
+          <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+          <li id="auth-nav-item"><a href="auth.html" class="nav-link active">Личный кабинет</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    
+    <header class="page-intro">
+      <h1 class="page-title">Личный кабинет абитуриента</h1>
+      <p class="page-subtitle">Вход и регистрация учетной записи для подачи заявлений и отслеживания статуса</p>
+    </header>
+
+    <!-- Если пользователь уже авторизован -->
+    <div id="auth-user-profile" class="box" style="display: none; max-width: 600px; margin: 0 auto;">
+      <h2>Вы авторизованы</h2>
+      <ul class="simple-list" style="list-style: none; padding-left: 0;">
+        <li style="margin-bottom: 8px;"><strong>ФИО:</strong> <span id="profile-name"></span></li>
+        <li style="margin-bottom: 8px;"><strong>Email:</strong> <span id="profile-email"></span></li>
+        <li style="margin-bottom: 8px;"><strong>Дата регистрации:</strong> <span id="profile-created"></span></li>
+      </ul>
+      <div style="display: flex; gap: 10px; margin-top: 15px;">
+        <a href="applications.html" class="btn btn-primary">Мои заявления</a>
+        <button id="logout-btn" class="btn btn-outline" type="button">Выйти из аккаунта</button>
+      </div>
+    </div>
+
+    <!-- Блок неавторизованного пользователя: две формы -->
+    <div id="auth-forms-container" class="action-grid">
+
+      <!-- Форма Входа -->
+      <section class="box">
+        <h2>Вход в личный кабинет</h2>
+        <div id="login-alert" style="display: none;"></div>
+        <form id="login-form" action="#" method="post" novalidate>
+          <div class="form-group">
+            <label for="login-email">Электронная почта:</label>
+            <input type="email" id="login-email" name="email" class="form-control" placeholder="demo@student.ru" required>
+            <span id="login-email-error" class="field-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="login-password">Пароль:</label>
+            <input type="password" id="login-password" name="password" class="form-control" placeholder="••••••••" required>
+            <span id="login-password-error" class="field-error"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Войти</button>
+          
+          <p style="margin-top: 12px; font-size: 13px; color: #64748b; background: #f8fafc; padding: 8px; border: 1px solid #e2e8f0; border-radius: 4px;">
+            <strong>Тестовый аккаунт для проверки:</strong><br>
+            Логин: <code>demo@student.ru</code><br>
+            Пароль: <code>student123</code>
+          </p>
+        </form>
+      </section>
+
+      <!-- Форма Регистрации -->
+      <section class="box">
+        <h2>Регистрация нового абитуриента</h2>
+        <div id="register-alert" style="display: none;"></div>
+        <form id="register-form" action="#" method="post" novalidate>
+          <div class="form-group">
+            <label for="reg-name">Ваше ФИО:</label>
+            <input type="text" id="reg-name" name="full_name" class="form-control" placeholder="Сергеев Петр Алексеевич" required>
+            <span id="reg-name-error" class="field-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-email">Электронная почта:</label>
+            <input type="email" id="reg-email" name="email" class="form-control" placeholder="petr@example.com" required>
+            <span id="reg-email-error" class="field-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-password">Пароль (не менее 6 символов):</label>
+            <input type="password" id="reg-password" name="password" class="form-control" placeholder="••••••••" required>
+            <span id="reg-password-error" class="field-error"></span>
+          </div>
+
+          <button type="submit" class="btn btn-outline" style="width: 100%;">Зарегистрироваться</button>
+        </form>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <p><strong>Кафедра Н2</strong> «Инновационная инженерия и интеллектуальные системы»</p>
+        <p>Санкт-Петербург, ул. 1-я Красноармейская, д. 1/21, ауд. 255. Тел.: (812) 495-77-77</p>
+      </div>
+      <ul class="footer-nav">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="teachers.html">Преподаватели</a></li>
+        <li><a href="applications.html">Заявки</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        <li><a href="auth.html">Вход</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

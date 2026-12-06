@@ -9,7 +9,6 @@
 </head>
 <body>
 
-  <!-- Шапка сайта -->
   <header class="site-header">
     <div class="header-container">
       <a href="index.html" class="brand-link">
@@ -22,12 +21,12 @@
           <li><a href="applications.html" class="nav-link">Заявки абитуриентов</a></li>
           <li><a href="schedule.html" class="nav-link">Расписание</a></li>
           <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+          <li id="auth-nav-item"><a href="auth.html" class="nav-link">Вход</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- Основное содержимое -->
   <main class="main-content">
 
     <section class="info-block">
@@ -59,86 +58,8 @@
 
     <section class="section">
       <h2 class="section-title">Преподаватели кафедры</h2>
-      <div class="teachers-grid">
-
-        <article class="teacher-card">
-          <img src="assets/images/teacher-1.svg" alt="Иванов А. С." class="teacher-photo" width="300" height="300">
-          <div class="teacher-body">
-            <h3 class="teacher-name">Иванов А. С.</h3>
-            <p class="teacher-title">Зав. кафедрой, профессор</p>
-            <p class="teacher-desc">Архитектура распределенных систем, теория управления.</p>
-            <div class="teacher-footer">
-              <span>Стаж: 24 года</span>
-              <a href="teacher-detail.html">Подробнее</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="teacher-card">
-          <img src="assets/images/teacher-2.svg" alt="Смирнова Е. В." class="teacher-photo" width="300" height="300">
-          <div class="teacher-body">
-            <h3 class="teacher-name">Смирнова Е. В.</h3>
-            <p class="teacher-title">Доцент</p>
-            <p class="teacher-desc">Объектно-ориентированное программирование, структуры данных.</p>
-            <div class="teacher-footer">
-              <span>Стаж: 16 лет</span>
-              <a href="teacher-detail.html">Подробнее</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="teacher-card">
-          <img src="assets/images/teacher-3.svg" alt="Кузнецов Д. М." class="teacher-photo" width="300" height="300">
-          <div class="teacher-body">
-            <h3 class="teacher-name">Кузнецов Д. М.</h3>
-            <p class="teacher-title">Доцент</p>
-            <p class="teacher-desc">Интернет-технологии, клиент-серверные приложения.</p>
-            <div class="teacher-footer">
-              <span>Стаж: 12 лет</span>
-              <a href="teacher-detail.html">Подробнее</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="teacher-card">
-          <img src="assets/images/teacher-4.svg" alt="Васильева О. Н." class="teacher-photo" width="300" height="300">
-          <div class="teacher-body">
-            <h3 class="teacher-name">Васильева О. Н.</h3>
-            <p class="teacher-title">Старший преподаватель</p>
-            <p class="teacher-desc">Базы данных, проектирование информационных систем.</p>
-            <div class="teacher-footer">
-              <span>Стаж: 9 лет</span>
-              <a href="teacher-detail.html">Подробнее</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="teacher-card">
-          <img src="assets/images/teacher-5.svg" alt="Петров И. В." class="teacher-photo" width="300" height="300">
-          <div class="teacher-body">
-            <h3 class="teacher-name">Петров И. В.</h3>
-            <p class="teacher-title">Доцент</p>
-            <p class="teacher-desc">Интеллектуальные системы, машинное обучение.</p>
-            <div class="teacher-footer">
-              <span>Стаж: 14 лет</span>
-              <a href="teacher-detail.html">Подробнее</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="teacher-card">
-          <img src="assets/images/teacher-6.svg" alt="Соколова М. А." class="teacher-photo" width="300" height="300">
-          <div class="teacher-body">
-            <h3 class="teacher-name">Соколова М. А.</h3>
-            <p class="teacher-title">Преподаватель</p>
-            <p class="teacher-desc">Микроконтроллеры, аппаратные интерфейсы.</p>
-            <div class="teacher-footer">
-              <span>Стаж: 7 лет</span>
-              <a href="teacher-detail.html">Подробнее</a>
-            </div>
-          </div>
-        </article>
-
+      <div id="index-teachers-grid" class="teachers-grid">
+        <p style="grid-column: 1 / -1; color: #64748b;">Загрузка данных с сервера...</p>
       </div>
       <p style="margin-top: 15px;"><a href="teachers.html">Перейти ко всему списку преподавателей &rarr;</a></p>
     </section>

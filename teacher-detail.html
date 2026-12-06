@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Иванов Александр Сергеевич — Кафедра Н2</title>
+  <title>Преподаватель кафедры Н2</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/main.js" defer></script>
 </head>
 <body>
 
-  <!-- Шапка сайта -->
   <header class="site-header">
     <div class="header-container">
       <a href="index.html" class="brand-link">
@@ -22,33 +21,33 @@
           <li><a href="applications.html" class="nav-link">Заявки абитуриентов</a></li>
           <li><a href="schedule.html" class="nav-link">Расписание</a></li>
           <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+          <li id="auth-nav-item"><a href="auth.html" class="nav-link">Вход</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- Профиль преподавателя -->
   <main class="main-content">
     
     <header class="page-intro">
       <p style="margin-bottom: 5px;"><a href="teachers.html">&larr; Назад к списку преподавателей</a></p>
-      <h1 class="page-title">Иванов Александр Сергеевич</h1>
-      <p class="page-subtitle">Заведующий кафедрой Н2, доктор технических наук, профессор</p>
+      <h1 id="teacher-full-name" class="page-title">Загрузка профиля...</h1>
+      <p id="teacher-title-subtitle" class="page-subtitle"></p>
     </header>
 
-    <article class="detail-layout">
+    <article id="teacher-detail-box" class="detail-layout">
       
       <!-- Боковая панель -->
       <aside class="detail-sidebar">
-        <img src="assets/images/teacher-1.svg" alt="Иванов Александр Сергеевич" class="detail-photo" width="260" height="260">
+        <img id="teacher-photo" src="assets/images/teacher-1.svg" alt="Фотография преподавателя" class="detail-photo" width="260" height="260">
         
         <ul class="info-list">
-          <li><strong>Должность:</strong> Заведующий кафедрой</li>
-          <li><strong>Ученая степень:</strong> доктор технических наук</li>
-          <li><strong>Ученое звание:</strong> профессор</li>
-          <li><strong>Педагогический стаж:</strong> 24 года</li>
-          <li><strong>Кабинет:</strong> Главный корпус, ауд. 255</li>
-          <li><strong>Email:</strong> a.s.ivanov@univ.edu</li>
+          <li><strong>Должность:</strong> <span id="teacher-role-name">—</span></li>
+          <li><strong>Ученая степень:</strong> <span id="teacher-degree">—</span></li>
+          <li><strong>Ученое звание:</strong> <span id="teacher-rank">—</span></li>
+          <li><strong>Педагогический стаж:</strong> <span id="teacher-exp">—</span></li>
+          <li><strong>Кабинет:</strong> <span id="teacher-room">—</span></li>
+          <li><strong>Email:</strong> <span id="teacher-email">—</span></li>
         </ul>
 
         <a href="schedule.html" class="btn btn-outline" style="text-align: center;">Расписание консультаций</a>
@@ -57,46 +56,17 @@
       <!-- Основная информация -->
       <section class="detail-content">
         <h2>Общие сведения</h2>
-        <p>
-          Иванов Александр Сергеевич руководит кафедрой Н2 «Инновационная инженерия и интеллектуальные системы».
-          Окончил университет в 2002 году. Читает лекционные курсы по архитектуре сложных информационных систем и методам распределенной обработки данных.
-        </p>
+        <p id="teacher-bio">Загрузка информации с сервера...</p>
 
         <h2>Преподаваемые дисциплины</h2>
-        <ul class="simple-list">
-          <li>Архитектура распределенных информационных систем</li>
-          <li>Проектирование наукоемких программных комплексов</li>
-          <li>Методология инженерных исследований</li>
-          <li>Основы системного анализа</li>
+        <ul id="teacher-disciplines-list" class="simple-list">
+          <li>Загрузка...</li>
         </ul>
 
         <h2>Консультационные часы</h2>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>День</th>
-                <th>Время</th>
-                <th>Аудитория</th>
-                <th>Примечание</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Вторник</td>
-                <td>14:00 – 16:00</td>
-                <td>405</td>
-                <td>Консультации по курсовым и ВКР</td>
-              </tr>
-              <tr>
-                <td>Четверг</td>
-                <td>11:00 – 13:00</td>
-                <td>405</td>
-                <td>Приемные часы заведующего кафедрой</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <p id="teacher-consult-schedule" style="background: #f8fafc; padding: 10px; border: 1px solid #e2e8f0; border-radius: 4px; font-size: 14px;">
+          Загрузка графика...
+        </p>
 
       </section>
 
@@ -104,7 +74,6 @@
 
   </main>
 
-  <!-- Подвал сайта -->
   <footer class="site-footer">
     <div class="footer-container">
       <div>
